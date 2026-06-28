@@ -1,6 +1,3 @@
-  GNU nano 9.0                                                            README.md                                                                     
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up>
-
 ## Submitting your solution
 
 Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendme>
@@ -27,8 +24,3 @@ We love receiving feedback! We're always looking to improve our challenges and o
 This challenge is completely free. Please share it with anyone who will find it useful for practice.
 
 **Have fun building!** 🚀
-
-
-^G Ayuda        ^O Guardar      ^F Buscar       ^K Cortar       ^T Ejecutar     ^C Ubicación    M-U Deshacer    M-A Poner marca M-] A llave
-^X Salir        ^R Leer fich.   ^\ Reemplazar   ^U Pegar        ^J Justificar   ^/ Ir a línea   M-E Rehacer     M-6 Copiar      ^B Buscar atrás
-
